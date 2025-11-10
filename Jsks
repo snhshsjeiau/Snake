@@ -1,0 +1,9 @@
+snake-game/
+├─ .gitignore
+├─ LICENSE
+├─ README.md
+├─ index.html
+├─ css/
+│  └─ style.css
+└─ js/
+   └─ game.js
